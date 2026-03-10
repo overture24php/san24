@@ -1,0 +1,220 @@
+@keyframes floatDamage {
+  0% { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
+  60% { opacity: 1; }
+  100% { transform: translateX(-50%) translateY(-90px) scale(0.7); opacity: 0; }
+}
+
+@keyframes attackRight {
+  0% { transform: translateX(0) scaleX(1); }
+  40% { transform: translateX(55px) scaleX(1.08); filter: brightness(1.4); }
+  100% { transform: translateX(0) scaleX(1); filter: brightness(1); }
+}
+
+@keyframes attackLeft {
+  0% { transform: translateX(0) scaleX(-1); }
+  40% { transform: translateX(-55px) scaleX(-1.08); filter: brightness(1.4); }
+  100% { transform: translateX(0) scaleX(-1); filter: brightness(1); }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-12px); }
+  30% { transform: translateX(12px); }
+  45% { transform: translateX(-8px); }
+  60% { transform: translateX(8px); }
+  75% { transform: translateX(-4px); }
+  90% { transform: translateX(4px); }
+}
+
+@keyframes shakeEnemy {
+  0%, 100% { transform: translateX(0) scaleX(-1); }
+  15% { transform: translateX(-12px) scaleX(-1); }
+  30% { transform: translateX(12px) scaleX(-1); }
+  45% { transform: translateX(-8px) scaleX(-1); }
+  60% { transform: translateX(8px) scaleX(-1); }
+  75% { transform: translateX(-4px) scaleX(-1); }
+  90% { transform: translateX(4px) scaleX(-1); }
+}
+
+@keyframes bounceDown {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+@keyframes pulseGold {
+  0%, 100% { box-shadow: 0 0 8px 2px rgba(212, 175, 55, 0.6), 0 0 20px rgba(212, 175, 55, 0.3); }
+  50% { box-shadow: 0 0 16px 5px rgba(212, 175, 55, 1), 0 0 35px rgba(212, 175, 55, 0.7); }
+}
+
+@keyframes screenFlash {
+  0% { opacity: 0; }
+  15% { opacity: 0.85; }
+  100% { opacity: 0; }
+}
+
+@keyframes victoryPulse {
+  0%, 100% { text-shadow: 0 0 10px #d4af37, 0 0 20px #d4af37; }
+  50% { text-shadow: 0 0 20px #d4af37, 0 0 40px #d4af37, 0 0 60px #d4af37; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes skillPulse {
+  0% { transform: translateX(0) scale(1); filter: brightness(1); }
+  25% { transform: translateX(-15px) scale(0.95); filter: brightness(0.8); }
+  50% { transform: translateX(0) scale(1.05); filter: brightness(2) saturate(2); box-shadow: 0 0 30px 10px rgba(100, 180, 255, 0.8); }
+  100% { transform: translateX(0) scale(1); filter: brightness(1); }
+}
+
+@keyframes ultimateCharge {
+  0% { transform: translateX(0) scale(1); filter: brightness(1); }
+  20% { transform: translateX(-20px) scale(0.9); filter: brightness(0.7); }
+  50% { transform: translateX(-30px) scale(0.88); filter: brightness(0.5) saturate(0); }
+  70% { transform: translateX(80px) scale(1.25); filter: brightness(5) saturate(5) hue-rotate(30deg); }
+  100% { transform: translateX(0) scale(1); filter: brightness(1); }
+}
+
+@keyframes enemyUltimate {
+  0% { transform: translateX(0) scaleX(-1); filter: brightness(1); }
+  20% { transform: translateX(20px) scaleX(-1); filter: brightness(1.5) saturate(3); }
+  50% { transform: translateX(30px) scaleX(-1.1); filter: brightness(3) saturate(5) hue-rotate(-30deg); }
+  70% { transform: translateX(-70px) scaleX(-1.15); filter: brightness(4) saturate(5); }
+  100% { transform: translateX(0) scaleX(-1); filter: brightness(1); }
+}
+
+@keyframes enemyDie {
+  0% { opacity: 1; filter: brightness(1) saturate(1); transform: scaleX(-1); }
+  30% { filter: brightness(4) saturate(0); transform: scaleX(-1) scale(1.1); }
+  60% { opacity: 0.4; filter: brightness(0) saturate(0); transform: scaleX(-1) scale(0.9) translateY(10px); }
+  100% { opacity: 0; filter: brightness(0) saturate(0); transform: scaleX(-1) scale(0.7) translateY(30px); }
+}
+
+@keyframes levelUpIn {
+  0% { transform: scale(0.5) rotate(-5deg); opacity: 0; }
+  60% { transform: scale(1.05) rotate(1deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes starSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.2); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes particleFloat {
+  0% { transform: translateY(0) translateX(0) scale(1); opacity: 0.8; }
+  100% { transform: translateY(-120px) translateX(var(--x-drift, 20px)) scale(0); opacity: 0; }
+}
+
+@keyframes glowPulseBlue {
+  0%, 100% { box-shadow: 0 0 10px 3px rgba(59,130,246,0.7), 0 0 25px rgba(59,130,246,0.4), inset 0 0 10px rgba(59,130,246,0.1); }
+  50% { box-shadow: 0 0 20px 6px rgba(59,130,246,1), 0 0 45px rgba(59,130,246,0.7), inset 0 0 20px rgba(59,130,246,0.2); }
+}
+
+@keyframes glowPulseRed {
+  0%, 100% { box-shadow: 0 0 10px 3px rgba(239,68,68,0.7), 0 0 25px rgba(239,68,68,0.4), inset 0 0 10px rgba(239,68,68,0.1); }
+  50% { box-shadow: 0 0 20px 6px rgba(239,68,68,1), 0 0 45px rgba(239,68,68,0.7), inset 0 0 20px rgba(239,68,68,0.2); }
+}
+
+@keyframes hpBarPulse {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.3); }
+}
+
+@keyframes typewriter {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gameOverReveal {
+  0% { opacity: 0; letter-spacing: 0.5em; }
+  100% { opacity: 1; letter-spacing: 0.15em; }
+}
+
+@keyframes floatParticle {
+  0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.4; }
+  100% { transform: translateY(-10vh) translateX(var(--x-end, 30px)); opacity: 0; }
+}
+
+@keyframes idleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-9px); }
+}
+
+@keyframes frameAttack {
+  0%   { transform: translateX(0)    scale(1);    filter: brightness(1); }
+  35%  { transform: translateX(70px) scale(1.06); filter: brightness(1.5); }
+  65%  { transform: translateX(70px) scale(1.06); filter: brightness(1.5); }
+  100% { transform: translateX(0)    scale(1);    filter: brightness(1); }
+}
+
+@keyframes frameAttackEnemy {
+  0%   { transform: translateX(0)     scale(1);    filter: brightness(1); }
+  35%  { transform: translateX(-70px) scale(1.06); filter: brightness(1.5); }
+  65%  { transform: translateX(-70px) scale(1.06); filter: brightness(1.5); }
+  100% { transform: translateX(0)     scale(1);    filter: brightness(1); }
+}
+
+@keyframes frameSkill {
+  0%   { transform: translateX(0)     scale(1);    filter: brightness(1)   drop-shadow(0 0 0px transparent); }
+  25%  { transform: translateX(-14px) scale(0.93); filter: brightness(0.7) drop-shadow(0 0 0px transparent); }
+  55%  { transform: translateX(0)     scale(1.1);  filter: brightness(2.5) drop-shadow(0 0 20px rgba(100,200,255,0.9)); }
+  100% { transform: translateX(0)     scale(1);    filter: brightness(1)   drop-shadow(0 0 0px transparent); }
+}
+
+@keyframes frameUltimate {
+  0%   { transform: translateX(0)      scale(1);    filter: brightness(1); }
+  20%  { transform: translateX(-30px)  scale(0.87); filter: brightness(0.4); }
+  55%  { transform: translateX(120px)  scale(1.25); filter: brightness(6) saturate(3); }
+  100% { transform: translateX(0)      scale(1);    filter: brightness(1); }
+}
+
+@keyframes frameEnemyUltimate {
+  0%   { transform: translateX(0)     scale(1);    filter: brightness(1); }
+  20%  { transform: translateX(20px)  scale(0.9);  filter: brightness(1.8) saturate(2); }
+  55%  { transform: translateX(-100px) scale(1.2); filter: brightness(4) saturate(4); }
+  100% { transform: translateX(0)     scale(1);    filter: brightness(1); }
+}
+
+@keyframes frameShake {
+  0%, 100% { transform: translateX(0); }
+  12%  { transform: translateX(-14px); }
+  25%  { transform: translateX(14px); }
+  37%  { transform: translateX(-10px); }
+  50%  { transform: translateX(10px); }
+  62%  { transform: translateX(-6px); }
+  75%  { transform: translateX(6px); }
+  87%  { transform: translateX(-3px); }
+}
+
+@keyframes frameDefeat {
+  0%   { opacity: 1;   filter: brightness(1) saturate(1); transform: scale(1)    translateY(0); }
+  20%  { opacity: 1;   filter: brightness(6) saturate(0); transform: scale(1.08) translateY(-10px); }
+  55%  { opacity: 0.4; filter: brightness(0) saturate(0); transform: scale(0.92) translateY(6px); }
+  100% { opacity: 0;   filter: brightness(0) saturate(0); transform: scale(0.75) translateY(35px); }
+}
+
+@keyframes borderGlowPulseBlue {
+  0%, 100% { box-shadow: 0 0 12px 4px rgba(59,130,246,0.75), 0 0 30px 8px rgba(59,130,246,0.35); }
+  50%       { box-shadow: 0 0 22px 8px rgba(59,130,246,1),    0 0 55px 14px rgba(59,130,246,0.55); }
+}
+
+@keyframes borderGlowPulseRed {
+  0%, 100% { box-shadow: 0 0 12px 4px rgba(239,68,68,0.75), 0 0 30px 8px rgba(239,68,68,0.35); }
+  50%       { box-shadow: 0 0 22px 8px rgba(239,68,68,1),    0 0 55px 14px rgba(239,68,68,0.55); }
+}
